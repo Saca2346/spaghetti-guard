@@ -1,0 +1,40 @@
+﻿No,Referensi,Jumlah,Nilai,Footprint
+1,BZ1,1,Buzzer aktif 5V,Buzzer_12x9.5RM7.6
+2,C1,1,100uF 50V,CP_Radial_D8.0mm_P3.50mm
+3,C2,1,470uF 10V,CP_Radial_D8.0mm_P3.50mm
+4,"C3, C4, C5, C6, C7",5,100nF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+5,D1,1,SS56,D_SMC
+6,D2,1,SMBJ28A,D_SMB
+7,"D3, D4",2,SS14,D_SMA
+8,"D5, D6",2,1N4148W,D_SOD-123
+9,D7,1,SS34,D_SMA
+10,F1,1,ATO 5A,Fuseholder_Blade_ATO_Littelfuse_Pudenz_2_Pin
+11,J1,1,24V IN,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+12,J2,1,5V OUT Orange Pi,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+13,J3,1,UART OPi,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+14,J4,1,E-STOP NC,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+15,J5,1,K1 COIL 24V,JST_VH_B2P-VH_1x02_P3.96mm_Vertical
+16,J6,1,LED STRIP 24V ≤1A,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+17,J7,1,RESET (NO),JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+18,J8,1,HOTEND HE+,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+19,J9,1,BED SENSE,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+20,J10,1,"AUX (3V3, GPIO14, GND)",JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+21,J11,1,BUCK IN,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+22,J12,1,BUCK OUT 5V,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+23,K2,1,G5LE-1 24VDC,Relay_SPDT_Omron-G5LE-1
+24,LED1,1,Hijau 3mm,LED_D3.0mm
+25,LED2,1,Merah 3mm,LED_D3.0mm
+26,"Q1, Q2, Q3",3,AO3400A,SOT-23
+27,Q4,1,2N7002,SOT-23
+28,R1,1,10m 1% 1W,R_2512_6332Metric_Pad1.40x3.35mm_HandSolder
+29,"R2, R6, R8, R9, R20, R21",6,100R,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+30,"R3, R7, R12, R13",4,100k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+31,"R4, R10",2,4k7 0.25W,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+32,"R5, R11, R19",3,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+33,R14,1,47k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+34,"R15, R16",2,4k7,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+35,"R17, R18",2,330R,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+36,R22,1,6k2,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+37,U2,1,INA219AIDR,SOIC-8_3.9x4.9mm_P1.27mm
+38,"U3, U4",2,PC817C,DIP-4_W7.62mm
+39,U5,1,ESP32-S3-DevKitC-1 N16R8,ESP32-S3-DevKitC-1_Socket
